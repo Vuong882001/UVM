@@ -1,0 +1,117 @@
+# vsim -l reset_test.log -assertdebug -c fifo_tb "+UVM_TESTNAME=reset_test" "+UVM_VERBOSITY=UVM_HIGH" -do "log -r /*; run -all;" 
+# Start time: 21:02:12 on Jan 04,2026
+# ** Note: (vsim-3813) Design is being optimized due to module recompilation...
+# ** Warning: (vopt-2009) At least one design unit was compiled with optimization level -O0 or -O1.
+# Use vdir -l command to find such design units.
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=1.
+# //  Questa Sim-64
+# //  Version 2021.2_1 linux_x86_64 May 15 2021
+# //
+# //  Copyright 1991-2021 Mentor Graphics Corporation
+# //  All Rights Reserved.
+# //
+# //  QuestaSim and its associated documentation contain trade
+# //  secrets and commercial or financial information that are the property of
+# //  Mentor Graphics Corporation and are privileged, confidential,
+# //  and exempt from disclosure under the Freedom of Information Act,
+# //  5 U.S.C. Section 552. Furthermore, this information
+# //  is prohibited from disclosure under the Trade Secrets Act,
+# //  18 U.S.C. Section 1905.
+# //
+# Loading sv_std.std
+# Loading work.sync_fifo_if(fast)
+# Loading mtiUvm.uvm_pkg(fast)
+# Loading work.vip_pkg(fast)
+# Loading work.seq_pkg(fast)
+# Loading work.env_pkg(fast)
+# Loading work.test_pkg(fast)
+# Loading work.top_pkg(fast)
+# Loading mtiUvm.questa_uvm_pkg(fast)
+# Loading work.fifo_tb(fast)
+# Loading work.sync_fifo_if(fast__2)
+# Loading work.sync_fifo(fast)
+# Loading /home/thanhvuong/questasim/uvm-1.1d/linux_x86_64/uvm_dpi.so
+# log -r /*
+#  run -all
+# ----------------------------------------------------------------
+# UVM-1.1d
+# (C) 2007-2013 Mentor Graphics Corporation
+# (C) 2007-2013 Cadence Design Systems, Inc.
+# (C) 2006-2013 Synopsys, Inc.
+# (C) 2011-2013 Cypress Semiconductor Corp.
+# ----------------------------------------------------------------
+# 
+#   ***********       IMPORTANT RELEASE NOTES         ************
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_NO_DEPRECATED undefined.
+#   See http://www.eda.org/svdb/view.php?id=3313 for more details.
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_OBJECT_MUST_HAVE_CONSTRUCTOR undefined.
+#   See http://www.eda.org/svdb/view.php?id=3770 for more details.
+# 
+#       (Specify +UVM_NO_RELNOTES to turn off this notice)
+# 
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(277) @ 0: reporter [Questa UVM] QUESTA_UVM-1.2.3
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(278) @ 0: reporter [Questa UVM]  questa_uvm::init(+struct)
+# UVM_INFO ../tb/fifo_tb.sv(44) @ 0: reporter [PARAMETER] DATA_WIDTH=         32, DEPTH=         32
+# UVM_INFO ../tb/fifo_tb.sv(47) @ 0: reporter [TB_TOP] START TB_TOP
+# UVM_INFO @ 0: reporter [RNTST] Running test reset_test...
+# UVM_INFO ../test/base_test.sv(13) @ 0: uvm_test_top [BASE_TEST] Build phase entered!
+# UVM_INFO ../test/base_test.sv(20) @ 0: uvm_test_top [BASE_TEST] Build phase exited!
+# UVM_INFO @ 0: reporter [UVMTOP] UVM testbench topology:
+# --------------------------------------------------------------
+# Name                       Type                    Size  Value
+# --------------------------------------------------------------
+# uvm_test_top               reset_test              -     @471 
+#   fifo_env                 fifo_environment        -     @479 
+#     fifo_agt               fifo_agent              -     @489 
+#       drv                  fifo_driver             -     @616 
+#         rsp_port           uvm_analysis_port       -     @631 
+#         seq_item_port      uvm_seq_item_pull_port  -     @623 
+#       mnt                  fifo_monitor            -     @639 
+#       sqr                  fifo_sequencer          -     @646 
+#         rsp_export         uvm_analysis_export     -     @653 
+#         seq_item_export    uvm_seq_item_pull_imp   -     @747 
+#         arbitration_queue  array                   0     -    
+#         lock_queue         array                   0     -    
+#         num_last_reqs      integral                32    'd1  
+#         num_last_rsps      integral                32    'd1  
+#     fifo_scb               fifo_scoreboard         -     @496 
+#     vsqr                   fifo_vsequencer         -     @503 
+#       rsp_export           uvm_analysis_export     -     @510 
+#       seq_item_export      uvm_seq_item_pull_imp   -     @604 
+#       arbitration_queue    array                   0     -    
+#       lock_queue           array                   0     -    
+#       num_last_reqs        integral                32    'd1  
+#       num_last_rsps        integral                32    'd1  
+# --------------------------------------------------------------
+# 
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(339) @ 0: reporter [Questa UVM] End Of Elaboration
+# UVM_INFO ../test/reset_test.sv(13) @ 0: uvm_test_top [RESET_TEST] Reset_test is running!
+# UVM_INFO ../VIP/monitor.sv(19) @ 0: uvm_test_top.fifo_env.fifo_agt.mnt [RESET_TEST] Monitor run_phase is running!
+# UVM_INFO ../VIP/driver.sv(18) @ 0: uvm_test_top.fifo_env.fifo_agt.drv [RESET_TEST] Driver run_phase is running!
+# UVM_INFO ../sequence/reset_seq.sv(11) @ 0: uvm_test_top.fifo_env.fifo_agt.sqr@@seq [RESET_TEST] Reset_sequence is running!
+# UVM_INFO verilog_src/uvm-1.1d/src/base/uvm_objection.svh(1267) @ 0: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+# 
+# --- UVM Report Summary ---
+# 
+# ** Report counts by severity
+# UVM_INFO :   14
+# UVM_WARNING :    0
+# UVM_ERROR :    0
+# UVM_FATAL :    0
+# ** Report counts by id
+# [BASE_TEST]     2
+# [PARAMETER]     1
+# [Questa UVM]     3
+# [RESET_TEST]     4
+# [RNTST]     1
+# [TB_TOP]     1
+# [TEST_DONE]     1
+# [UVMTOP]     1
+# ** Note: $finish    : /home/thanhvuong/questasim/linux_x86_64/../verilog_src/uvm-1.1d/src/base/uvm_root.svh(430)
+#    Time: 0 ns  Iteration: 218  Instance: /fifo_tb
+# End time: 21:02:16 on Jan 04,2026, Elapsed time: 0:00:04
+# Errors: 0, Warnings: 1

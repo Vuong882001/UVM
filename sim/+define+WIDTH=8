@@ -1,0 +1,36 @@
+QuestaSim-64 vlog 2021.2_1 Compiler 2021.05 May 15 2021
+Start time: 17:49:04 on Dec 28,2025
+vlog -sv -O0 "+acc=rn" -f compile.f 
+-- Compiling package uart_pkg
+-- Compiling package udma_pkg
+-- Compiling package uart_pkg
+** Warning: ../rtl/uart_pkg.sv(1): (vlog-2275) Existing package 'uart_pkg' at line 1 will be overwritten.
+-- Compiling module udma_uart_rx
+-- Compiling module udma_uart_tx
+-- Compiling module udma_uart_top
+-- Importing package udma_pkg
+-- Compiling module udma_uart_reg_if
+-- Compiling module sync_fifo
+-- Compiling package vip_pkg
+-- Importing package mtiUvm.uvm_pkg (uvm-1.1d Built-in)
+** Note: (vlog-2286) ../VIP/vip_package.sv(3): Using implicit +incdir+/home/thanhvuong/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src from import uvm_pkg
+-- Compiling package env_pkg
+-- Importing package vip_pkg
+-- Compiling package test_pkg
+-- Importing package env_pkg
+-- Compiling package top_pkg
+-- Importing package test_pkg
+-- Compiling interface sync_fifo_if
+-- Compiling module fifo_tb
+-- Importing package top_pkg
+** Warning: ../tb/fifo_tb.sv(44): (vlog-2244) Variable 'cfg' is implicitly static. You must either explicitly declare it as static or automatic
+or remove the initialization in the declaration of variable.
+-- Compiling module tb_top
+
+Top level modules:
+	udma_uart_rx
+	udma_uart_tx
+	fifo_tb
+	tb_top
+End time: 17:49:04 on Dec 28,2025, Elapsed time: 0:00:00
+Errors: 0, Warnings: 2

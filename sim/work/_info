@@ -1,0 +1,563 @@
+m255
+K4
+z2
+Z0 !s99 nomlopt
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+!s11f vlog 2021.2_1 2021.05, May 15 2021
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z1 d/home/thanhvuong/UVM/sim
+T_opt
+!s11d test_pkg /home/thanhvuong/UVM/sim/work 1 sync_fifo_if 1 /home/thanhvuong/UVM/sim/work 
+!s11d seq_pkg /home/thanhvuong/UVM/sim/work 1 sync_fifo_if 1 /home/thanhvuong/UVM/sim/work 
+!s11d env_pkg /home/thanhvuong/UVM/sim/work 1 sync_fifo_if 1 /home/thanhvuong/UVM/sim/work 
+!s11d vip_pkg /home/thanhvuong/UVM/sim/work 1 sync_fifo_if 1 /home/thanhvuong/UVM/sim/work 
+!s110 1767535333
+V=;RTL@hP;3QQEN]9a@H4;2
+04 7 4 work fifo_tb fast 0
+=1-000ae431a4f1-695a72e4-74c5d-e7a
+!s124 OEM100
+o-quiet -auto_acc_if_foreign -work work
+Z2 tCvgOpt 0
+n@_opt
+OL;O;2021.2_1;73
+Xenv_pkg
+Z3 !s115 sync_fifo_if
+Z4 DXx6 sv_std 3 std 0 22 9oUSJO;AeEaW`l:M@^WG92
+Z5 DXx6 mtiUvm 7 uvm_pkg 0 22 8V[`8]Q0W57le7Z>zYaAj1
+Z6 DXx4 work 7 vip_pkg 0 22 SeJF??6U8;cU?HUBD<3mc1
+Z7 !s110 1767535327
+!i10b 1
+!s100 <fkWUQFob8W66LfTSzHHM2
+I8`OgPddhTPQoH7E66X<Ed1
+S1
+R1
+w1767023743
+8../tb/env_pkg.sv
+F../tb/env_pkg.sv
+Z8 F/home/thanhvuong/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/uvm_macros.svh
+Z9 F/home/thanhvuong/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_version_defines.svh
+Z10 F/home/thanhvuong/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_message_defines.svh
+Z11 F/home/thanhvuong/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_phase_defines.svh
+Z12 F/home/thanhvuong/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_object_defines.svh
+Z13 F/home/thanhvuong/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_printer_defines.svh
+Z14 F/home/thanhvuong/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_tlm_defines.svh
+Z15 F/home/thanhvuong/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/tlm1/uvm_tlm_imps.svh
+Z16 F/home/thanhvuong/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_sequence_defines.svh
+Z17 F/home/thanhvuong/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_callback_defines.svh
+Z18 F/home/thanhvuong/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_reg_defines.svh
+Z19 F/home/thanhvuong/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_deprecated_defines.svh
+F../tb/fifo_scoreboard.sv
+F../tb/fifo_env.sv
+!i122 87
+Z20 L0 1 0
+V8`OgPddhTPQoH7E66X<Ed1
+Z21 OL;L;2021.2_1;73
+r1
+!s85 0
+31
+Z22 !s108 1767535327.000000
+Z23 !s107 ../sequence/reset_seq.sv|../sequence/base_seq.sv|../test/reset_test.sv|../test/base_test.sv|../tb/fifo_env.sv|../tb/fifo_scoreboard.sv|../VIP/agent.sv|../VIP/fifo_vseqr.sv|../VIP/fifo_seqr.sv|../VIP/monitor.sv|../VIP/driver.sv|../VIP/fifo_config.sv|../VIP/transaction.sv|/home/thanhvuong/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_deprecated_defines.svh|/home/thanhvuong/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_reg_defines.svh|/home/thanhvuong/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_callback_defines.svh|/home/thanhvuong/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_sequence_defines.svh|/home/thanhvuong/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/tlm1/uvm_tlm_imps.svh|/home/thanhvuong/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_tlm_defines.svh|/home/thanhvuong/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_printer_defines.svh|/home/thanhvuong/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_object_defines.svh|/home/thanhvuong/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_phase_defines.svh|/home/thanhvuong/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_message_defines.svh|/home/thanhvuong/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_version_defines.svh|/home/thanhvuong/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/uvm_macros.svh|../tb/tb_top.sv|../tb/fifo_tb.sv|../tb/top_pkg.sv|../sequence/seq_pkg.sv|../test/test_pkg.sv|../tb/env_pkg.sv|../VIP/vip_package.sv|../rtl/syn_fifo.v|../rtl/udma_uart_reg_if.sv|../rtl/udma_uart_top.sv|../rtl/udma_uart_tx.sv|../rtl/udma_uart_rx.sv|../rtl/udma_pkg.sv|../rtl/uart_pkg.sv|
+Z24 !s90 -sv|-O0|+acc=rn|+define+WIDTH=32|+define+DEPTH=32|-f|compile.f|
+!s101 -O0
+!i113 0
+Z25 o-sv -O0 +acc=rn -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+Z26 !s92 -sv -O0 +acc=rn +define+WIDTH=32 +define+DEPTH=32 +incdir+../tb +incdir+../test +incdir+../sequence +incdir+../VIP -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+R2
+vfifo_tb
+R4
+R5
+R6
+Z27 DXx4 work 7 env_pkg 0 22 8`OgPddhTPQoH7E66X<Ed1
+Z28 DXx4 work 7 seq_pkg 0 22 `7fY:dP<L78cS4elLcH?43
+Z29 DXx4 work 8 test_pkg 0 22 m07E6D[cYTjCZd>Zn`Anb1
+DXx4 work 7 top_pkg 0 22 CAOzco:h=B^hS`z8jhEd[3
+R7
+!i10b 1
+!s100 ZglTAQM?GlO3Md:z76h@m3
+IlU6hQ;0>C2]?BX>5Ck8S?0
+S1
+R1
+Z30 w1766920663
+Z31 8../tb/fifo_tb.sv
+Z32 F../tb/fifo_tb.sv
+R8
+R9
+R10
+R11
+R12
+R13
+R14
+R15
+R16
+R17
+R18
+R19
+!i122 87
+L0 19 6503
+Z33 VDg1SIo80bB@j0V0VzS_@n1
+R21
+r1
+!s85 0
+31
+R22
+R23
+R24
+!s101 -O0
+!i113 0
+R25
+R26
+R2
+Xseq_pkg
+R3
+R4
+R5
+R6
+R7
+!i10b 1
+!s100 PEj2H_g3XMZEak3GYDWU`0
+I`7fY:dP<L78cS4elLcH?43
+S1
+R1
+w1767535317
+8../sequence/seq_pkg.sv
+F../sequence/seq_pkg.sv
+R8
+R9
+R10
+R11
+R12
+R13
+R14
+R15
+R16
+R17
+R18
+R19
+F../sequence/base_seq.sv
+F../sequence/reset_seq.sv
+!i122 87
+R20
+V`7fY:dP<L78cS4elLcH?43
+R21
+r1
+!s85 0
+31
+R22
+R23
+R24
+!s101 -O0
+!i113 0
+R25
+R26
+R2
+vsync_fifo
+R4
+R7
+!i10b 1
+!s100 GR4oa:VD[>9J>En=YA4VR0
+IIYIQ>DnXNPdlnJ^_eRa=_3
+S1
+R1
+w1765876339
+8../rtl/syn_fifo.v
+F../rtl/syn_fifo.v
+!i122 87
+L0 2 41
+R33
+R21
+r1
+!s85 0
+31
+R22
+R23
+R24
+!s101 -O0
+!i113 0
+R25
+R26
+R2
+Ysync_fifo_if
+R4
+R7
+!i10b 1
+!s100 ^DIITP9?c3e77kKc4L1MY3
+IF_Ki^bi[N9G=CcKdVoVfd3
+S1
+R1
+R30
+R31
+R32
+!i122 87
+R20
+R33
+R21
+r1
+!s85 0
+31
+R22
+R23
+R24
+!s101 -O0
+!i113 0
+R25
+R26
+R2
+vtb_top
+R4
+Z34 DXx4 work 8 udma_pkg 0 22 az16V2b<jdU;ej=S?FN3l3
+R7
+!i10b 1
+!s100 QZ^lNECKWna739[8;4BiC3
+I8cki^o4?gf[T>Lz4FnU^c0
+S1
+R1
+w1766133500
+8../tb/tb_top.sv
+F../tb/tb_top.sv
+!i122 87
+L0 1 137
+R33
+R21
+r1
+!s85 0
+31
+R22
+R23
+R24
+!s101 -O0
+!i113 0
+R25
+R26
+R2
+Xtest_pkg
+R3
+R4
+R5
+R6
+R27
+DXx4 work 7 seq_pkg 0 22 5J4RR:O[kfoFZOE3hQSHj3
+R7
+!i10b 1
+!s100 <LhChA`aoSJBkDgXAjAPc0
+Im07E6D[cYTjCZd>Zn`Anb1
+S1
+R1
+w1767534887
+8../test/test_pkg.sv
+F../test/test_pkg.sv
+R8
+R9
+R10
+R11
+R12
+R13
+R14
+R15
+R16
+R17
+R18
+R19
+F../test/base_test.sv
+F../test/reset_test.sv
+!i122 87
+R20
+Vm07E6D[cYTjCZd>Zn`Anb1
+R21
+r1
+!s85 0
+31
+R22
+R23
+R24
+!s101 -O0
+!i113 0
+R25
+R26
+R2
+Xtop_pkg
+R4
+R5
+R6
+R27
+R28
+R29
+R7
+!i10b 1
+!s100 ^<H`lm[FfV[FI5]1;H=PI0
+ICAOzco:h=B^hS`z8jhEd[3
+S1
+R1
+w1766313997
+8../tb/top_pkg.sv
+F../tb/top_pkg.sv
+R8
+R9
+R10
+R11
+R12
+R13
+R14
+R15
+R16
+R17
+R18
+R19
+!i122 87
+R20
+VCAOzco:h=B^hS`z8jhEd[3
+R21
+r1
+!s85 0
+31
+R22
+R23
+R24
+!s101 -O0
+!i113 0
+R25
+R26
+R2
+Xuart_pkg
+R4
+R7
+!i10b 1
+!s100 OG8<U;ZTI8nS4kaIBY[UN0
+IP<b2:Td6h9NX?mZ?G_cSK3
+S1
+R1
+Z35 w1765869652
+8../rtl/uart_pkg.sv
+F../rtl/uart_pkg.sv
+!i122 87
+R20
+VP<b2:Td6h9NX?mZ?G_cSK3
+R21
+r1
+!s85 0
+31
+R22
+R23
+R24
+!s101 -O0
+!i113 0
+R25
+R26
+R2
+Xudma_pkg
+R4
+R7
+!i10b 1
+!s100 34=cgaBT<7VfW6;YLaz6B3
+Iaz16V2b<jdU;ej=S?FN3l3
+S1
+R1
+w1765869857
+8../rtl/udma_pkg.sv
+F../rtl/udma_pkg.sv
+!i122 87
+L0 19 0
+Vaz16V2b<jdU;ej=S?FN3l3
+R21
+r1
+!s85 0
+31
+R22
+R23
+R24
+!s101 -O0
+!i113 0
+R25
+R26
+R2
+vudma_uart_reg_if
+R4
+R34
+R7
+!i10b 1
+!s100 4iFjmVc_IEEQTGWGoZ<aV0
+I>[Z;94LJ7fa^?h9IeG<d50
+S1
+R1
+R35
+8../rtl/udma_uart_reg_if.sv
+F../rtl/udma_uart_reg_if.sv
+!i122 87
+L0 40 286
+R33
+R21
+r1
+!s85 0
+31
+R22
+R23
+R24
+!s101 -O0
+!i113 0
+R25
+R26
+R2
+vudma_uart_rx
+R4
+R7
+!i10b 1
+!s100 ;gbeeJiEGj>JO6KEh0>2L2
+I@n7K]^a;jEdVZjXU^IKE^0
+S1
+R1
+R35
+8../rtl/udma_uart_rx.sv
+F../rtl/udma_uart_rx.sv
+!i122 87
+L0 21 260
+R33
+R21
+r1
+!s85 0
+31
+R22
+R23
+R24
+!s101 -O0
+!i113 0
+R25
+R26
+R2
+vudma_uart_top
+R4
+R34
+R7
+!i10b 1
+!s100 >_<?];K]?;>`?zc5oEVl82
+I@Sd9?Ul3<UfVfZWfBf8UY0
+S1
+R1
+w1766118103
+8../rtl/udma_uart_top.sv
+F../rtl/udma_uart_top.sv
+!i122 87
+L0 21 318
+R33
+R21
+r1
+!s85 0
+31
+R22
+R23
+R24
+!s101 -O0
+!i113 0
+R25
+R26
+R2
+vudma_uart_tx
+R4
+R7
+!i10b 1
+!s100 <6IQb_^3DPZL<S@7iUjgO2
+IG3i<4Kam_OQIjV:XR`6?o0
+S1
+R1
+R35
+8../rtl/udma_uart_tx.sv
+F../rtl/udma_uart_tx.sv
+!i122 87
+L0 20 203
+R33
+R21
+r1
+!s85 0
+31
+R22
+R23
+R24
+!s101 -O0
+!i113 0
+R25
+R26
+R2
+Xvip_pkg
+R3
+R4
+R5
+R7
+!i10b 1
+!s100 m?Fe0GM>B19MiYa:]SA9N2
+ISeJF??6U8;cU?HUBD<3mc1
+S1
+R1
+w1767534706
+8../VIP/vip_package.sv
+F../VIP/vip_package.sv
+R8
+R9
+R10
+R11
+R12
+R13
+R14
+R15
+R16
+R17
+R18
+R19
+F../VIP/transaction.sv
+F../VIP/fifo_config.sv
+F../VIP/driver.sv
+F../VIP/monitor.sv
+F../VIP/fifo_seqr.sv
+F../VIP/fifo_vseqr.sv
+F../VIP/agent.sv
+!i122 87
+R20
+VSeJF??6U8;cU?HUBD<3mc1
+R21
+r1
+!s85 0
+31
+R22
+R23
+R24
+!s101 -O0
+!i113 0
+R25
+R26
+R2

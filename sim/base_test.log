@@ -1,0 +1,11 @@
+# vsim -l base_test.log -assertdebug -c tb_fifo "+UVM_TESTNAME=base_test" "+UVM_VERBOSITY=UVM_HIGH" -do "log -r /*; run -all;" 
+# Start time: 23:20:07 on Dec 29,2025
+# ** Note: (vsim-3812) Design is being optimized...
+# ** Error: (vopt-13130) Failed to find design unit tb_fifo.
+#         Searched libraries:
+#             work
+# Optimization failed
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=1, Warnings=0.
+# Error loading design
+# End time: 23:20:07 on Dec 29,2025, Elapsed time: 0:00:00
+# Errors: 1, Warnings: 0
